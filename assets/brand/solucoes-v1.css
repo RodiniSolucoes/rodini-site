@@ -1,0 +1,29 @@
+/* Rodini Brand Kit 1.0 — visual institucional, centralizado em tokens. */
+:root{--brand-background-dark:#141414;--brand-primary:#D4AF37;--brand-accent:#B89552;--brand-background-light:#F5F1E8;--brand-surface:#FFFFFF;--gold:#D4AF37;--gold-light:#D4AF37;--gold-dark:#B89552;--black:#141414;--dark:#141414;--card:#202020;--card2:#292929;--white:#F5F1E8;--gray:#b6b5b0;--sans:Inter,Arial,sans-serif;color-scheme:dark}
+html[data-theme="light"]{--gold:#72560C;--gold-light:#72560C;--gold-dark:#72560C;--black:#F5F1E8;--dark:#FFFFFF;--card:#FFFFFF;--card2:#ECE7DC;--white:#141414;--gray:#49453D;color-scheme:light}
+body{background:var(--black)!important;color:var(--white)!important;font-family:var(--sans)!important}
+html[data-theme="light"] nav,html[data-theme="light"] header,html[data-theme="light"] footer{background:#F5F1E8!important;color:#141414!important}
+html[data-theme="light"] .nav-links a,html[data-theme="light"] .brand,html[data-theme="light"] .back{color:#141414!important}
+html[data-theme="light"] .mvv-card,html[data-theme="light"] .metod-card,html[data-theme="light"] .valor-item,html[data-theme="light"] .rodini-product-card{color:#141414}
+:focus-visible{outline:3px solid var(--gold)!important;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.rodini-theme{border:1px solid var(--gold);color:var(--gold);background:transparent;border-radius:7px;padding:9px 12px;font:600 12px Inter,Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.rodini-theme:hover{background:var(--gold);color:var(--black)}
+.rodini-official-logo{height:76px;width:auto;max-width:190px;object-fit:contain;display:block}
+.rodini-logo-frame{display:flex;align-items:center;justify-content:center;min-width:105px;padding:3px;background:#141414;border-radius:5px}
+@media(max-width:800px){.rodini-official-logo{height:60px;max-width:130px}.rodini-theme{padding:7px 9px}.rodini-logo-frame{min-width:80px}}
+
+/* Layout e contraste para a identidade homologada */
+nav{background:rgba(20,20,20,.97)!important;gap:14px}
+.nav-logo{display:inline-flex;align-items:center;text-decoration:none;flex:0 0 auto}
+.nav-links{gap:clamp(9px,1.45vw,26px)}
+#mvv{padding-top:176px}
+html[data-theme="light"] nav{background:rgba(245,241,232,.97)!important}
+html[data-theme="light"] .rodini-product-info p,html[data-theme="light"] .section-desc,html[data-theme="light"] .mvv-card p,html[data-theme="light"] .valor-item p,html[data-theme="light"] .metod-card p{color:#49453D!important}
+html[data-theme="light"] .rodini-product-info strong{color:#141414}
+html[data-theme="light"] .rodini-product-art{background:linear-gradient(135deg,#30291b,#141414)}
+html[data-theme="light"] .rodini-product-art span{color:#F1D681}
+html[data-theme="light"] .footer-brand{color:#141414}
+footer .rodini-logo-frame{background:transparent}
+@media(max-width:900px){#mvv{padding-top:145px}nav{flex-wrap:wrap;justify-content:center;padding:12px 16px!important}.nav-links{justify-content:center;flex-wrap:wrap}}
+@media(max-width:580px){#mvv{padding-top:184px}.nav-links{gap:9px}.nav-links a{font-size:11px}.rodini-theme{font-size:11px}}

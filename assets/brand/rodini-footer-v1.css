@@ -1,0 +1,110 @@
+/* Rodini Brand Kit V1.0 — rodapé único e temático para todas as páginas.
+   Padrão visual: logotipo, navegação, razão social e copyright.
+   Unidade de negócio controla apenas cores, marca e tagline. */
+footer.rodini-footer{
+  --footer-bg:#141414;
+  --footer-fg:#F5F1E8;
+  --footer-divider:rgba(212,175,55,.25);
+  display:block!important;position:relative!important;width:100%!important;
+  min-height:0!important;max-width:none!important;
+  margin:0!important;padding:35px clamp(20px,4vw,72px) 30px!important;
+  background:var(--footer-bg)!important;color:var(--footer-fg)!important;
+  border-top:1px solid var(--footer-divider)!important;
+  font:400 14px/1.55 Inter,system-ui,Arial,sans-serif!important;
+  letter-spacing:normal!important;text-align:left!important;
+}
+footer.rodini-footer--solucoes{--footer-bg:#141414;--footer-fg:#F5F1E8;--footer-divider:rgba(212,175,55,.25)}
+footer.rodini-footer--financas{--footer-bg:#102C46;--footer-fg:#FFFFFF;--footer-divider:rgba(84,211,163,.23)}
+.rodini-footer *{box-sizing:border-box}
+.rodini-footer .rodini-footer-inner{
+  width:100%!important;max-width:1680px!important;margin:0 auto!important;padding:0!important;
+  display:block!important;
+}
+.rodini-footer .rodini-footer-top{
+  display:flex!important;flex-direction:row!important;align-items:center!important;
+  justify-content:space-between!important;gap:30px!important;
+  width:100%!important;margin:0!important;padding:0!important;
+}
+.rodini-footer .rodini-footer-brand{
+  display:flex!important;flex:none!important;align-items:center!important;
+  gap:14px!important;min-width:310px!important;max-width:410px!important;
+  margin:0!important;padding:0!important;
+}
+.rodini-footer .rodini-footer-logo{
+  display:block!important;flex:0 0 auto!important;height:90px!important;width:108px!important;
+  max-height:90px!important;max-width:108px!important;object-fit:contain!important;margin:0!important;
+}
+.rodini-footer .rodini-footer-title{
+  margin:0 0 4px!important;font:700 19px/1.3 Inter,system-ui,Arial,sans-serif!important;
+  color:var(--footer-fg)!important;letter-spacing:normal!important;
+}
+.rodini-footer .rodini-footer-tagline{
+  margin:0!important;font:400 14px/1.5 Inter,system-ui,Arial,sans-serif!important;
+  color:var(--footer-fg)!important;
+}
+.rodini-footer nav.rodini-footer-links{
+  position:static!important;inset:auto!important;top:auto!important;
+  display:flex!important;flex:1 1 auto!important;flex-direction:row!important;
+  align-items:center!important;justify-content:flex-end!important;flex-wrap:nowrap!important;
+  width:auto!important;max-width:none!important;min-width:0!important;min-height:0!important;
+  gap:16px!important;margin:0!important;padding:0!important;height:auto!important;
+  border:0!important;background:transparent!important;box-shadow:none!important;
+  backdrop-filter:none!important;transform:none!important;
+}
+.rodini-footer .rodini-footer-links a{
+  display:inline-block!important;white-space:nowrap!important;
+  color:var(--footer-fg)!important;text-decoration:underline!important;
+  font:600 13px/1.5 Inter,system-ui,Arial,sans-serif!important;
+  letter-spacing:normal!important;text-transform:none!important;margin:0!important;
+}
+.rodini-footer .rodini-footer-links a:hover,.rodini-footer .rodini-footer-links a:focus-visible{
+  text-decoration-thickness:2px!important;text-underline-offset:3px!important;
+}
+.rodini-footer .rodini-footer-rule{
+  display:block!important;width:100%!important;height:1px!important;
+  border:0!important;margin:22px 0 19px!important;
+  background:var(--footer-divider)!important;
+}
+.rodini-footer .rodini-footer-legal,.rodini-footer .rodini-footer-copy{
+  color:var(--footer-fg)!important;font:400 13px/1.6 Inter,system-ui,Arial,sans-serif!important;
+  letter-spacing:normal!important;margin:0!important;padding:0!important;
+}
+.rodini-footer .rodini-footer-copy{margin-top:9px!important}
+@media(max-width:1450px){
+  .rodini-footer .rodini-footer-top{flex-wrap:wrap!important;gap:18px!important}
+  .rodini-footer nav.rodini-footer-links{justify-content:flex-start!important;flex-wrap:wrap!important;gap:9px 20px!important}
+}
+@media(max-width:650px){
+  footer.rodini-footer{padding:27px 20px 25px!important}
+  .rodini-footer .rodini-footer-top{align-items:flex-start!important}
+  .rodini-footer .rodini-footer-brand{min-width:0!important;max-width:100%!important}
+  .rodini-footer .rodini-footer-logo{height:74px!important;width:86px!important}
+  .rodini-footer .rodini-footer-title{font-size:17px!important}
+  .rodini-footer .rodini-footer-tagline{font-size:13px!important}
+  .rodini-footer nav.rodini-footer-links{gap:8px 17px!important}
+  .rodini-footer .rodini-footer-links a{font-size:12px!important}
+  .rodini-footer .rodini-footer-legal,.rodini-footer .rodini-footer-copy{font-size:12px!important}
+}
+
+/* Padronização ótica das logos oficiais em todos os cabeçalhos.
+   Os SVGs incorporam os PNGs homologados, sem alterar os desenhos. */
+:root{--rodini-logo-header-width:108px;--rodini-logo-header-height:90px;--rodini-logo-footer-width:108px;--rodini-logo-footer-height:90px}
+nav .nav-logo .rodini-official-logo,
+header .brand .rodini-official-logo,
+header nav .brand .rodini-financas-logo{
+  display:block!important;width:var(--rodini-logo-header-width)!important;
+  height:var(--rodini-logo-header-height)!important;
+  max-width:var(--rodini-logo-header-width)!important;max-height:var(--rodini-logo-header-height)!important;
+  min-width:0!important;object-fit:contain!important;flex:0 0 auto!important;
+  margin:0!important;padding:0!important;border-radius:0!important;
+}
+.rodini-footer .rodini-footer-logo{
+  width:var(--rodini-logo-footer-width)!important;
+  height:var(--rodini-logo-footer-height)!important;
+  max-width:var(--rodini-logo-footer-width)!important;
+  max-height:var(--rodini-logo-footer-height)!important;
+  min-width:0!important;object-fit:contain!important;
+}
+@media(max-width:650px){
+ :root{--rodini-logo-header-width:86px;--rodini-logo-header-height:72px;--rodini-logo-footer-width:86px;--rodini-logo-footer-height:72px}
+}

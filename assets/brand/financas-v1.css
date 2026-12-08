@@ -1,0 +1,18 @@
+/* Rodini Brand Kit v1.0 — Finanças. Somente apresentação; sem lógica financeira. */
+:root{--brand-financas-night:#102C46;--brand-financas-primary:#087F5B;--brand-financas-accent:#54D3A2;--brand-financas-light:#EFF8F4;--brand-financas-surface:#FFFFFF}
+html{color-scheme:light}
+body{font-family:Inter,system-ui,Arial,sans-serif;background:var(--brand-financas-light);color:var(--brand-financas-night)}
+header,footer,.hero{background:var(--brand-financas-night);color:#FFFFFF}
+.btn,.cta,.plans .best a{background:var(--brand-financas-primary);color:#FFFFFF}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--brand-financas-accent)!important;outline-offset:3px}
+.rodini-financas-logo{width:110px;height:92px;object-fit:contain;display:block}
+nav .brand{display:flex;align-items:center;gap:8px;min-width:100px}
+.rodini-financas-theme{background:transparent;color:#FFFFFF;border:1px solid #54D3A2;border-radius:8px;padding:8px 10px;cursor:pointer;font:600 12px Inter,Arial,sans-serif}
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#102C46;color:#EFF8F4}
+html[data-theme=dark] main,html[data-theme=dark] section:not(.hero section){color:#EFF8F4}
+html[data-theme=dark] article,html[data-theme=dark] figure,html[data-theme=dark] details{background:#183C55;color:#EFF8F4;border-color:#315670}
+html[data-theme=dark] h1,html[data-theme=dark] h2,html[data-theme=dark] h3,html[data-theme=dark] p,html[data-theme=dark] small,html[data-theme=dark] label{color:inherit}
+html[data-theme=dark] header,html[data-theme=dark] footer,html[data-theme=dark] .hero{background:#0B2238}
+@media(max-width:760px){.rodini-financas-logo{width:75px;height:63px}nav{flex-wrap:wrap;gap:8px}.rodini-financas-theme{font-size:11px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

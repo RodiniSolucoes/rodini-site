@@ -14,3 +14,7 @@ footer.rodini-footer{display:block!important;width:100%;max-width:none!important
 .rodini-footer .rodini-footer-copy{margin-top:14px!important}
 @media(max-width:940px){.rodini-footer .rodini-footer-top{grid-template-columns:1fr}.rodini-footer .rodini-footer-links{justify-content:flex-start}}
 @media(max-width:600px){footer.rodini-footer{padding:30px 20px!important}.rodini-footer .rodini-footer-brand{gap:12px}.rodini-footer .rodini-footer-logo{height:80px;width:90px}.rodini-footer .rodini-footer-title{font-size:18px!important}.rodini-footer .rodini-footer-tagline{font-size:14px}}
+
+/* neutraliza estilos de navegação do cabeçalho ao reutilizar nav no rodapé */
+.rodini-footer nav.rodini-footer-links{position:static!important;top:auto!important;left:auto!important;right:auto!important;display:flex!important;align-items:center!important;justify-content:flex-end!important;flex-wrap:wrap!important;width:auto!important;max-width:none!important;height:auto!important;min-height:0!important;padding:0!important;margin:0!important;background:transparent!important;box-shadow:none!important;border:0!important;backdrop-filter:none!important;transform:none!important}
+@media(max-width:940px){.rodini-footer nav.rodini-footer-links{justify-content:flex-start!important}}

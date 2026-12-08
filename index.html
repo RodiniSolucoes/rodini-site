@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rodini Soluções | Planejamento com Propósito</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/brand/solucoes-v1.css">
   <style>
     :root {
       --gold: #C9A84C;
@@ -534,7 +535,7 @@
     @media(max-width:760px) { .rodini-product-card { grid-template-columns:1fr;padding:20px;gap:20px; } .rodini-product-art { min-height:170px; } }
   </style>
 </head>
-<body>
+<body><script>(function(){var e=document.documentElement;var saved;try{saved=localStorage.getItem("rodini-site-theme")}catch(_){};e.dataset.theme=saved==="light"?"light":"dark";window.rodiniToggleTheme=function(){var n=e.dataset.theme==="light"?"dark":"light";e.dataset.theme=n;try{localStorage.setItem("rodini-site-theme",n)}catch(_){ }document.querySelectorAll(".rodini-theme").forEach(function(b){b.textContent=n==="light"?"☾ Escuro":"☀ Claro";b.setAttribute("aria-label","Alternar para modo "+(n==="light"?"escuro":"claro"))})};window.addEventListener("DOMContentLoaded",function(){document.querySelectorAll(".rodini-theme").forEach(function(b){b.textContent=e.dataset.theme==="light"?"☾ Escuro":"☀ Claro"})})})();</script>
 
   <!-- NAV -->
   <nav>
@@ -547,6 +548,7 @@
       <li class="produtos-menu"><details><summary>Produtos</summary><div class="produtos-submenu"><a href="/livros/">Livros</a><a href="/controle-financeiro/">Controle Financeiro</a></div></details></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
+    <button class="rodini-theme" type="button" onclick="rodiniToggleTheme()" aria-label="Alternar tema claro ou escuro">☀ Claro</button>
   </nav>
 
   <!-- MISSÃO, VISÃO, VALORES -->

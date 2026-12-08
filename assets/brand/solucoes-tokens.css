@@ -1,0 +1,6 @@
+/* Rodini Brand Kit v1.0 — Soluções. Official palette; semantic aliases. */
+:root{--brand-background-dark:#141414;--brand-primary:#D4AF37;--brand-accent:#B89552;--brand-background-light:#F5F1E8;--brand-surface:#FFFFFF;--brand-font:Inter,Arial,sans-serif;--gold:var(--brand-primary);--gold-light:var(--brand-primary);--gold-dark:var(--brand-accent);--black:var(--brand-background-dark);--dark:var(--brand-background-dark);--card:#202020;--card2:#282828;--white:var(--brand-background-light);--gray:#b8b8b8;--sans:var(--brand-font);color-scheme:dark}
+:root[data-theme="light"]{--black:var(--brand-background-light);--dark:var(--brand-surface);--card:var(--brand-surface);--card2:#eee9df;--white:var(--brand-background-dark);--gray:#514d45;--gold:#765b16;--gold-light:#765b16;--gold-dark:#765b16;color-scheme:light}
+body{font-family:var(--brand-font)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
